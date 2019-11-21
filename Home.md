@@ -7,6 +7,6 @@ This wiki is a collection of different articles dealing with the usage and docum
 [Latest](https://github.com/blaidd4drwg/shinyCoreScan/blob/master/README.md) (always in the README.md)
 
 
-## German user manuals:
+## Deutschsprachige Bedienungsanleitungen:
 
-
+[v0.9-beta](https://github.com/blaidd4drwg/shinyCoreScan/wiki/Bedienungsanleitung---v0.9-beta)
