@@ -59,19 +59,19 @@ Das bedeutet, dass der Name des Langkerns (z.B. MI18-L8) von einem Sonderzeichen
 
 Falls `concatenate core sections` ausgewählt wird mit aufsteigender (ascending) oder absteigender (descending; Standard) Sortierung der Sektionen, so kann ein Element für die Vorschau des Spektrums links im Panel ausgewählt werden. Das Spektrum wird dann über die gesamte (zusammengesetzte) Tiefe `z` des Langkerns gezeichnet. Eine Tabelle zeigt Informationen über die Länge jede Sektion an, die dazugehörige `SectionID`, den Namen des Langkerns und die absolute Länge/Tiefe `z`. Dieser Modus muss gewählt werden, um auf der Plotting-Seite Langkerne zu visualisieren.
 
-![Import-Seite für zusammengesetzten Langkern](README_files/shinyCoreScan_import_longcore.png)
+![Import-Seite für zusammengesetzten Langkern](https://github.com/blaidd4drwg/shinyCoreScan/blob/master/README_files/shinyCoreScan_import_longcore.png)
 
 ### Diagnostics page
 
 The diagnostics page is used to inspect the XRF data and to clean it, i.e. remove spurious data.
 
-![Diagnostics page - spectra](README_files/shinyCoreScan_diagnostics_spectra.png)
+![Diagnostics page - spectra](https://github.com/blaidd4drwg/shinyCoreScan/blob/master/README_files/shinyCoreScan_diagnostics_spectra.png)
 
 The diagnostics are done for every core (or core section) individually, the `CoreID` can be changed in the upper left part of the page. Changes done to the data are automatically applied and saved.
 
 Below the plot output, there are different inputs that control the plot and data.
 
-![Diagnostics page - controls](README_files/shinyCoreScan_diagnostics_controls.png)
+![Diagnostics page - controls](https://github.com/blaidd4drwg/shinyCoreScan/blob/master/README_files/shinyCoreScan_diagnostics_controls.png)
 
 1. First column: Plot options
 
@@ -95,7 +95,7 @@ Below the plot output, there are different inputs that control the plot and data
 
 **Warning**: If you switch from one core (section) to another one, the excluded depths and elements will be reset, if they already exist. It is thus a good idea to process the core sections in order.
 
-![Diagnostics page - excluded elements](README_files/shinyCoreScan_diagnostics_excluded.png)
+![Diagnostics page - excluded elements](https://github.com/blaidd4drwg/shinyCoreScan/blob/master/README_files/shinyCoreScan_diagnostics_excluded.png)
 *Screenshot showing data cleaning for core MI18-L8-A. The elements Ar, Hg and U were excluded and an outlier in the spectrum of Y was marked with a box, ready to be removed.*
 
 Once you are done with data inspection and cleaning, you can proceed to the next pages of shinyCoreScan.
