@@ -41,7 +41,7 @@ shinyCoreScan ist auf verschiedene Unterseiten verteilt: Import, Diagnostics, Pl
 
 Die Import-Seite `import` erlaubt dem Benutzer den Import seiner/ihrer XRF Corescanner-Dateien (bAXIL batch csv-Dateien). Jede Datei sollte nur die Daten eines einzigen Kerns (oder einer Kern-Sektion) enthalten. Falls der Import fehlschlägt, überprüfe, ob es bei den Spektrum-Dateien Duplikate gibt (spe-Dateien, die von der bAXIL XRF-Scan-Software erstellt wurden).
 
-![Import-Seite zu Beginn](../blob/master/README_files/shinyCoreScan_import_init.png)
+[[../blob/master/README_files/shinyCoreScan_import_init.png|Import-Seite zu Beginn]]
 
 Während des Imports werden die XRF-Daten aus den geladenen Dateien umstrukturiert und gesäubert:
 * Der Versatz (Offset) zu Beginn jedes Kerns (welcher vom Versatz/Step in der Scan-Software eingestellt wurde, z.B. um Stopfmaterial/Blumenkäse zu Beginn zu überspringen) wird entfernt, das heisst, dass die Tiefe genullt wird. Um allerdings später ggf. Kern-Sektionen zu einem Langkern (longcore) zusammenzuschliessen, muss ein Wert von 1 mm wieder addiert werden. In der Praxis sollte dies keine Probleme bereiten.
