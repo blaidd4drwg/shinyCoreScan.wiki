@@ -61,19 +61,19 @@ Falls `concatenate core sections` ausgewählt wird mit aufsteigender (ascending)
 
 ![Import-Seite für zusammengesetzten Langkern](https://github.com/blaidd4drwg/shinyCoreScan/blob/master/README_files/shinyCoreScan_import_longcore.png)
 
-### Diagnostics page
+### Diagnostik-Seite
 
-The diagnostics page is used to inspect the XRF data and to clean it, i.e. remove spurious data.
+Die Diagnostik-Seite wird verwendet, um die XRF-Daten zu inspizieren und ggf. zu säubern, das heisst, um Ausreisser und sonstige fehlerhafte Daten zu entfernen.
 
-![Diagnostics page - spectra](https://github.com/blaidd4drwg/shinyCoreScan/blob/master/README_files/shinyCoreScan_diagnostics_spectra.png)
+![Diagnostik-Seite - Spektren](https://github.com/blaidd4drwg/shinyCoreScan/blob/master/README_files/shinyCoreScan_diagnostics_spectra.png)
 
-The diagnostics are done for every core (or core section) individually, the `CoreID` can be changed in the upper left part of the page. Changes done to the data are automatically applied and saved.
+Die Diagnostik wird für jeden Kern (oder Kern-Sektion) unabhängig gemacht, die `CoreID` (der Name des Kerns) kann links oben geändert werden. Änderungen an den Daten werden automatisch angewendet und gespeichert.
 
-Below the plot output, there are different inputs that control the plot and data.
+Unterhalb des Plot-Begrenzung befinden sich verschiedene Steuerelemente, die die Verarbeitung und Darstellung der Daten beeinflussen.
 
-![Diagnostics page - controls](https://github.com/blaidd4drwg/shinyCoreScan/blob/master/README_files/shinyCoreScan_diagnostics_controls.png)
+![Diagnostik-Seite - Steuerelemente](https://github.com/blaidd4drwg/shinyCoreScan/blob/master/README_files/shinyCoreScan_diagnostics_controls.png)
 
-1. First column: Plot options
+1. Erste Spalte: Plot-Optionen
 
 * The `diagnostics mode` control offers three different modes.
 
