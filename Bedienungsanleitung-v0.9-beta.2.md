@@ -1,6 +1,6 @@
 # shinyCoreScan
 
-*Diese deutschsprachige Bedienungsanleitung bezieht sich auf shinyCoreScan v0.9-beta*
+* Diese deutschsprachige Bedienungsanleitung bezieht sich auf shinyCoreScan v0.9-beta*
 
 shinyCoreScan ist eine Web-App, die in R unter Verwendung des Pakets Shiny geschrieben wurde und die Avaatech XRF Corescanner-Dateien (bAXIL batch csv-Dateien) verarbeitet und welche es erlaubt, die XRF-Daten zu überprüfen, validieren, säubern und visualisieren.
 
