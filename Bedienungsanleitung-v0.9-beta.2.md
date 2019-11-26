@@ -75,27 +75,50 @@ Unterhalb des Plot-Begrenzung befinden sich verschiedene Steuerelemente, die die
 
 1. Erste Spalte: Plot-Optionen
 
-* The `diagnostics mode` control offers three different modes.
+* Das `diagnostics mode` Steuerelement erlaubt die Wahl eines von drei verschiedenen Modi.
 
-  * `Element spectra (cps)`: Shows all available elements with their respective specta using cps (counts per second). Useful to get a first overview of the data.
-  * `Relative standard deviation`: Shows the computed relative standard deviation in percent (relative to cps). This is particularly useful to see elements with high noise (relative standard deviation high in whole spectrum) and to detect outliers (either only for specific elements or in all elements).
-  * `Goodness of fit`: Shows the goodness of the fit (Chi square value) that was reached when the XRF model was fitted to the spectrum. Lower is better, ideally below 5-10. High values/noise suggest a problem with peak deconvolution (e.g. overlapping XRF absorption lines), sharp peaks suggest problems with a measurement or gaps in the surface of the core.
+  * `Element spectra (cps)`: Zeigt alle verfügbaren Elemente mit den jeweiligen Spektren mit cps (counts per second) an. Nützlich, um einen ersten Überblick über die Daten zu erhalten.
+  * `Relative standard deviation`: Zeigt die berechnete relative Standardabweichung in Prozent (relativ zu cps). Besonders nützlich um Elemente mit hohem Rauschen (hohe relative Standardabweichung über die gesamte Kernlänge) und solche mit Ausreissern (scharfe Peaks, entweder nur bei einzelnen Elementen oder bei allen Elementen) zu finden.
+  * `Goodness of fit`: Zeigt die Resultate des Chi-Quadrat-Anpassungstest, welche beim Fit/Anpassung des XRF-Modells zu den XRF-Spektren errechnet wurden. Tiefer ist besser, idealerweise unter 5-10. Hohe Werte/Rauschen deuten auf ein Problem mit der Peak-Dekonvolution hin (z.B. durch überlappende XRF-Absorptionslinien), scharfe Peaks deuten auf eine Problem mit der Messung oder Lücken/Löcher in der Oberfläche des Kerns.
 
-* `Y min` and `Y max` can be used to change the range of the Y axis for each plot facet.
-*  `X limits` does the same for the X axis.
-*  `|σ rel| median spectrum threshold` allows to mark all elements that have an absolute relative standard deviation with a median (over the whole spectrum) above the given value. A good way to see all noisy elements at once.
-*  `σ rel horizontal line` can be used to draw a line in the relative standard deviation plot to see high values more clearly.
-*  `χ2 horizontal line` can be used to draw a line in the goodness of fit plot to see high values more clearly.
+* `Y min` und `Y max` können dazu benutzt werden, um die Y-Achsenlimite für jeden Plot festzulegen. 
+*  `X limits` tut dasselbe für die X-Achsen.
+*  `|σ rel| median spectrum threshold` erlaubt es, alle Elemente zu markieren, die im Median eine absolute relative Standardabweichung (über die gesamte Kernlänge gesehen) über einem gegebenen Wert aufweisen. Dies ist eine gute Möglichkeit, um alle "verrauschten" Elemente auf einmal zu sehen.
+*  `σ rel horizontal line` kann dazu benutzt werden, um eine rote waagrechte Linie im rel. Standardabweichungs-Plot zu zeichen (als Mittel um hohe Werte sichtbarer zu machen).
+*  `χ2 horizontal line` kann dazu verwendet werden, um eine horizontale Linie im Chi-Quadrat-Anpassungs-Plot zu zeichnen und um dadurch hohe Werte sichtbarer zu machen.
 
-2. Second column: Cleaning/excluding data
+2. Zweite Spalte: Säubern und Ausschliessen von Daten
 
-* `Include/Exclude elements` allows to exclude elements that have noisy spectra or are not of concern. You should generally exclude elements with spectra that are not trustworthy (e.g. poor goodness of fit and high errors).
-* To exclude depths, you can draw a rectangle around points to exclude with the crosshair cursor (+) and then press the button `Remove points`. Excluded depths are removed for every element of a core (section)!
-* To include **all** previously excluded depths, i.e. to reset the settings, use `Reset current core`.
+* `Include/Exclude elements` erlaubt das Ausschliessen von (unwichtigen) Elementen mit einem verrauschten Spektrum. Generell sollten unglaubwürdige Spektren verworfen werden (z.B. solche mit hohen Chi-Quadrat-Werten und hohen Standardabweichungen/Fehlern).
+* Um einzelne (oder eine Gruppe) Messpunkte/Tiefen für jedes Element des betreffenden Kerns (Sektion) auszuschliessen, kannst du ein mit der Maus und dem Kreuz-Mauszeiger auf den Spektren Datenpunkte mit einem Rechteck markieren und dann mit dem Knopf `Remove points` ausschliessen.
+* Um **alle** zuvor ausgeschlossenen Tiefen eines bestimmten Kerns wieder einzuschliessen, wähle `Reset current core`.
 
-**Warning**: If you switch from one core (section) to another one, the excluded depths and elements will be reset, if they already exist. It is thus a good idea to process the core sections in order.
+**Achtung**: Wenn du von einem Kern (oder Kernsektion) zu einem anderen wechselt, werden die ausgeschlossenen Daten (sowohl Messpunkte, als auch Elemente) zurückgesetzt, wenn diese bereits existierten. Es ist daher sinnvoll, die Kerne der Reihe nach zu verarbeiten.
 
-![Diagnostics page - excluded elements](https://github.com/blaidd4drwg/shinyCoreScan/blob/master/README_files/shinyCoreScan_diagnostics_excluded.png)
-*Screenshot showing data cleaning for core MI18-L8-A. The elements Ar, Hg and U were excluded and an outlier in the spectrum of Y was marked with a box, ready to be removed.*
+![Diagnostik-Seite - ausgeschlossene Elemente](https://github.com/blaidd4drwg/shinyCoreScan/blob/master/README_files/shinyCoreScan_diagnostics_excluded.png)
+*Bildschirmaufnahme, welche die Daten-Säuberung für den Kern MI18-L8-A zeigt. Die Elemente Ar, Hg und U wurden ausgeschlossen und ein Ausreisser im Spektrum von Y wurde mit einer Box markiert und ist bereit für die Entfernung.*
 
-Once you are done with data inspection and cleaning, you can proceed to the next pages of shinyCoreScan.
+Sobald du die Sichtung der Daten und die Säuberung derselben abgeschlossen hast, kannst du auf die nächsten Seiten der Web-App gehen.
+
+### Plot-Seite
+
+Auf der Plot-Seite kannst du zurzeit zwischen drei verschiedenen Modi wählen (Auswahlbox links oben) um Daten des Corescanners zu berechnen und zeichnen:
+
+* `1 Core (Section) - X Elements` (1 Kern/Sektion - X Elemente) ist der Standardmodus und erlaubt die Berechnung von Elementproxies und zudem das Hinzufügen zusätzlicher Spuren (von Messungen wie ICP-OES, Wassergehalt, TC/TIC/TOC-Gehalt etc.) um eine Auswahl all dieser für einen Kern (oder Sektion) zu zeichnen.
+
+
+![Plotting-Seite - 1 Kern (Sektion) - X Elemente](https://github.com/blaidd4drwg/shinyCoreScan/blob/master/README_files/shinyCoreScan_plotting_1cXe.png)
+
+> Voraussetzungen für zusätzliche Spuren: Die zu hochladenden Dateien müssen gültige csv-Dateien sein, die mit einem Semikolon (;) unterteilt sind - das ist die Standardeinstellung für csv-Dateien, die aus Microsoft Excel heraus exportiert wurden. Die erste Spalte muss dabei "Depth" genannt sein und die Probentiefe in Zentimeter enthalten. Die Spaltenüberschriften der übrigen Spalten werden als Variablennamen interpretiert (siehe Bildschirmaufnahme oben).
+
+* `X Cores (Sections) - 1 Element` ist ein alternative Modus, welcher den Vergleich verschiedener Kerne oder Sektionen für ein bestimmtes Element (oder Element-Verhältnis) erlaubt. In diesem Modus können keine zusätzlichen Spuren hinzugefügt werden.
+
+![Plotting-Seite - X Kerne (Sektionen) - 1 Element](https://github.com/blaidd4drwg/shinyCoreScan/blob/master/README_files/shinyCoreScan_plotting_Xc1e.png)
+
+* `Longcore` ist eine Option, die nur zur Auswahl steht, wenn es sich beim Kern um einen gültigen Langkern handelt und die Option `concatenate core sections` auf der Import-Seite gewählt wurde. In diesem Modus können verschiedene Elemente (und Element-Verhältnisse) für den gesamten Langkern geplottet werden. Die Sektionen des Langkerns sind mit verschiedenen Farben markiert.
+
+![Plotting-Seite - Langkern](https://github.com/blaidd4drwg/shinyCoreScan/blob/master/README_files/shinyCoreScan_plotting_longcore.png)
+
+Die Steuerelemente unterhalb des Plot-Bereichs erlauben die Berechnung von Proxies/Elementverhältnissen und das Hochladen zusätzlicher Spuren. Die berechneten Spuren können dann ausgewählt werden und ein Neu-Zeichnen des Plots kann mit dem Knopf `(Re)draw plot` ausgelöst werden. Darüberhinaus kann der Plot-Stil geändert werden und der zuletzt gezeichnete Plot heruntergeladen werden.
+
+![Plotting-Seite - Steuerelemente](https://github.com/blaidd4drwg/shinyCoreScan/blob/master/README_files/shinyCoreScan_plotting_controls.png)
