@@ -9,4 +9,4 @@ This wiki is a collection of different articles dealing with the usage and docum
 
 ## Deutschsprachige Bedienungsanleitungen:
 
-[v0.9-beta.2](https://github.com/blaidd4drwg/shinyCoreScan/wiki/Bedienungsanleitung---v0.9-beta)
+[v0.9-beta.2](https://github.com/blaidd4drwg/shinyCoreScan/wiki/Bedienungsanleitung-v0.9-beta.2)
